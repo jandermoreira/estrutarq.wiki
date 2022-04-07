@@ -29,7 +29,7 @@ Todas as demais classes do módulo são derivadas de uma classe básica.
 
 
 ### _class_ CampoBasico(tipo: [str](https://docs.python.org/3/library/stdtypes.html#str))
-Base: [`estrutarq.dado.dado_comum.DadoBasico`](estrutarq.dado.md#estrutarq.dado.DadoBasico)
+Base: [`estrutarq.dado.dado_comum.DadoBasico`](estrutarq.dado#estrutarq.dado.DadoBasico)
 
 Classe básica para campo, a menor unidade de informação.
 
@@ -156,7 +156,7 @@ Cópia “rasa” do objeto.
 
 
 ### _class_ CampoBruto(valor='')
-Base: [`estrutarq.dado.dado_comum.DadoBruto`](estrutarq.dado.md#estrutarq.dado.DadoBruto), `estrutarq.campo.campo_comum.CampoBasico`
+Base: [`estrutarq.dado.dado_comum.DadoBruto`](estrutarq.dado#estrutarq.dado.DadoBruto), `estrutarq.campo.campo_comum.CampoBasico`
 
 Implementação das funções de um campo bruto, ou seja, sem organização
 de campo. O valor é sempre armazenado como cadeia de caracteres com
@@ -291,7 +291,7 @@ de bytes usando codificação UTF-8.
 
 
 ### _class_ CampoCadeiaTerminador(\*\*kwargs)
-Base: [`estrutarq.dado.dado_comum.DadoTerminador`](estrutarq.dado.md#estrutarq.dado.DadoTerminador), `estrutarq.campo.campo_cadeia.CampoCadeiaBasico`
+Base: [`estrutarq.dado.dado_comum.DadoTerminador`](estrutarq.dado#estrutarq.dado.DadoTerminador), `estrutarq.campo.campo_cadeia.CampoCadeiaBasico`
 
 Classe para cadeia de caracteres com terminador. O terminador de campo é
 definido por `estrutarq.campo.terminador_de_campo`.
@@ -307,11 +307,11 @@ definido por `estrutarq.campo.terminador_de_campo`.
 
 
 ### _class_ CampoCadeiaPrefixado(\*\*kwargs)
-Base: [`estrutarq.dado.dado_comum.DadoPrefixado`](estrutarq.dado.md#estrutarq.dado.DadoPrefixado), `estrutarq.campo.campo_cadeia.CampoCadeiaBasico`
+Base: [`estrutarq.dado.dado_comum.DadoPrefixado`](estrutarq.dado#estrutarq.dado.DadoPrefixado), `estrutarq.campo.campo_cadeia.CampoCadeiaBasico`
 
 Classe para cadeia de caracteres prefixada pelo comprimento. O prefixo é
 o adotado em
-[`DadoPrefixado`](estrutarq.dado.md#estrutarq.dado.DadoPrefixado).
+[`DadoPrefixado`](estrutarq.dado#estrutarq.dado.DadoPrefixado).
 
 
 * **Parâmetros**
@@ -324,11 +324,11 @@ o adotado em
 
 
 ### _class_ CampoCadeiaFixo(comprimento: [int](https://docs.python.org/3/library/functions.html#int), \*\*kwargs)
-Base: [`estrutarq.dado.dado_comum.DadoFixo`](estrutarq.dado.md#estrutarq.dado.DadoFixo), `estrutarq.campo.campo_cadeia.CampoCadeiaBasico`
+Base: [`estrutarq.dado.dado_comum.DadoFixo`](estrutarq.dado#estrutarq.dado.DadoFixo), `estrutarq.campo.campo_cadeia.CampoCadeiaBasico`
 
 Classe para cadeia de caracteres com comprimento fixo, com enchimento de
 bytes e preenchimento de bytes inválidos. O byte de prenchimento é o
-padrão de [`DadoFixo`](estrutarq.dado.md#estrutarq.dado.DadoFixo).
+padrão de [`DadoFixo`](estrutarq.dado#estrutarq.dado.DadoFixo).
 
 
 * **Parâmetros**
@@ -407,7 +407,7 @@ representação textual e codificação UTF-8
 
 
 ### _class_ CampoIntTerminador(terminador: [bytes](https://docs.python.org/3/library/stdtypes.html#bytes) = b'\\x00', \*\*kwargs)
-Base: [`estrutarq.dado.dado_comum.DadoTerminador`](estrutarq.dado.md#estrutarq.dado.DadoTerminador), `estrutarq.campo.campo_inteiro.CampoIntBasico`
+Base: [`estrutarq.dado.dado_comum.DadoTerminador`](estrutarq.dado#estrutarq.dado.DadoTerminador), `estrutarq.campo.campo_inteiro.CampoIntBasico`
 
 Classe para inteiro textual com terminador
 
@@ -415,7 +415,7 @@ Classe para inteiro textual com terminador
 
 
 ### _class_ CampoIntPrefixado(\*\*kwargs)
-Base: [`estrutarq.dado.dado_comum.DadoPrefixado`](estrutarq.dado.md#estrutarq.dado.DadoPrefixado), `estrutarq.campo.campo_inteiro.CampoIntBasico`
+Base: [`estrutarq.dado.dado_comum.DadoPrefixado`](estrutarq.dado#estrutarq.dado.DadoPrefixado), `estrutarq.campo.campo_inteiro.CampoIntBasico`
 
 Classe para inteiro textual com prefixo de comprimento_bloco
 
@@ -423,7 +423,7 @@ Classe para inteiro textual com prefixo de comprimento_bloco
 
 
 ### _class_ CampoIntBinario(\*\*kwargs)
-Base: [`estrutarq.dado.dado_comum.DadoBinario`](estrutarq.dado.md#estrutarq.dado.DadoBinario), `estrutarq.campo.campo_inteiro.CampoIntBasico`
+Base: [`estrutarq.dado.dado_comum.DadoBinario`](estrutarq.dado#estrutarq.dado.DadoBinario), `estrutarq.campo.campo_inteiro.CampoIntBasico`
 
 Classe para inteiro em formato binário (big endian) com 8 bytes
 e complemento para 2 para valores negativos
@@ -446,7 +446,7 @@ representação binária big-endian com sinal
 
 
 ### _class_ CampoIntFixo(comprimento: [int](https://docs.python.org/3/library/functions.html#int), \*\*kwargs)
-Base: [`estrutarq.dado.dado_comum.DadoFixo`](estrutarq.dado.md#estrutarq.dado.DadoFixo), `estrutarq.campo.campo_inteiro.CampoIntBasico`
+Base: [`estrutarq.dado.dado_comum.DadoFixo`](estrutarq.dado#estrutarq.dado.DadoFixo), `estrutarq.campo.campo_inteiro.CampoIntBasico`
 
 Classe para inteiro textual com tamanho fixo
 
@@ -478,7 +478,7 @@ Conversão do valor do campo para sequência de bytes textual
 
 
 ### _class_ CampoRealTerminador(terminador: [bytes](https://docs.python.org/3/library/stdtypes.html#bytes) = b'\\x00', \*\*kwargs)
-Base: [`estrutarq.dado.dado_comum.DadoTerminador`](estrutarq.dado.md#estrutarq.dado.DadoTerminador), `estrutarq.campo.campo_real.CampoRealBasico`
+Base: [`estrutarq.dado.dado_comum.DadoTerminador`](estrutarq.dado#estrutarq.dado.DadoTerminador), `estrutarq.campo.campo_real.CampoRealBasico`
 
 Classe para campo real com representação textual de comprimento_bloco fixo
 
@@ -486,7 +486,7 @@ Classe para campo real com representação textual de comprimento_bloco fixo
 
 
 ### _class_ CampoRealPrefixado(\*\*kwargs)
-Base: [`estrutarq.dado.dado_comum.DadoPrefixado`](estrutarq.dado.md#estrutarq.dado.DadoPrefixado), `estrutarq.campo.campo_real.CampoRealBasico`
+Base: [`estrutarq.dado.dado_comum.DadoPrefixado`](estrutarq.dado#estrutarq.dado.DadoPrefixado), `estrutarq.campo.campo_real.CampoRealBasico`
 
 Classe para campo real com representação textual de comprimento_bloco fixo
 
@@ -494,7 +494,7 @@ Classe para campo real com representação textual de comprimento_bloco fixo
 
 
 ### _class_ CampoRealBinario(\*\*kwargs)
-Base: [`estrutarq.dado.dado_comum.DadoBinario`](estrutarq.dado.md#estrutarq.dado.DadoBinario), `estrutarq.campo.campo_real.CampoRealBasico`
+Base: [`estrutarq.dado.dado_comum.DadoBinario`](estrutarq.dado#estrutarq.dado.DadoBinario), `estrutarq.campo.campo_real.CampoRealBasico`
 
 Classe para real em formato binário usando IEEE 754 de precisão dupla
 
@@ -514,6 +514,6 @@ IEEE 754 de precisão dupla
 
 
 ### _class_ CampoRealFixo(comprimento: [int](https://docs.python.org/3/library/functions.html#int), \*\*kwargs)
-Base: [`estrutarq.dado.dado_comum.DadoFixo`](estrutarq.dado.md#estrutarq.dado.DadoFixo), `estrutarq.campo.campo_real.CampoRealBasico`
+Base: [`estrutarq.dado.dado_comum.DadoFixo`](estrutarq.dado#estrutarq.dado.DadoFixo), `estrutarq.campo.campo_real.CampoRealBasico`
 
 Classe para campo real com representação textual de comprimento_bloco fixo

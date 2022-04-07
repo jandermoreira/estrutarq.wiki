@@ -23,100 +23,100 @@ disponíveis mecanismos de exclusão mútua ou escalonamento de acesso
 <!-- Licença: GNU GENERAL PUBLIC LICENSE V.3, 2007
 Jander Moreira, 2021-2022 -->
 
-* [Pacote `estrutarq.dado`](estrutarq.dado.md)
+* [Pacote `estrutarq.dado`](estrutarq.dado)
 
 
-    * [Módulo `dado_comum`](estrutarq.dado.md#modulo-dado-comum)
+    * [Módulo `dado_comum`](estrutarq.dado#modulo-dado-comum)
 
 
-        * [Dado básico](estrutarq.dado.md#dado-basico)
+        * [Dado básico](estrutarq.dado#dado-basico)
 
 
-        * [Dado bruto](estrutarq.dado.md#dado-bruto)
+        * [Dado bruto](estrutarq.dado#dado-bruto)
 
 
-        * [Dado com terminador](estrutarq.dado.md#dado-com-terminador)
+        * [Dado com terminador](estrutarq.dado#dado-com-terminador)
 
 
-        * [Dado prefixado pelo comprimento](estrutarq.dado.md#dado-prefixado-pelo-comprimento)
+        * [Dado prefixado pelo comprimento](estrutarq.dado#dado-prefixado-pelo-comprimento)
 
 
-        * [Dado binário](estrutarq.dado.md#dado-binario)
+        * [Dado binário](estrutarq.dado#dado-binario)
 
 
-        * [Dado de comprimento fixo](estrutarq.dado.md#dado-de-comprimento-fixo)
+        * [Dado de comprimento fixo](estrutarq.dado#dado-de-comprimento-fixo)
 
 
-* [Pacote `estrutarq.campo`](estrutarq.campo.md)
+* [Pacote `estrutarq.campo`](estrutarq.campo)
 
 
-    * [Organização básica](estrutarq.campo.md#module-estrutarq.campo.campo_comum)
+    * [Organização básica](estrutarq.campo#module-estrutarq.campo.campo_comum)
 
 
-        * [Campo básico](estrutarq.campo.md#campo-basico)
+        * [Campo básico](estrutarq.campo#campo-basico)
 
 
-        * [Campo bruto](estrutarq.campo.md#campo-bruto)
+        * [Campo bruto](estrutarq.campo#campo-bruto)
 
 
-    * [Cadeias de caracteres](estrutarq.campo.md#module-estrutarq.campo.campo_cadeia)
+    * [Cadeias de caracteres](estrutarq.campo#module-estrutarq.campo.campo_cadeia)
 
 
-        * [Campo cadeia básico](estrutarq.campo.md#campo-cadeia-basico)
+        * [Campo cadeia básico](estrutarq.campo#campo-cadeia-basico)
 
 
-        * [Campo cadeia com terminador](estrutarq.campo.md#campo-cadeia-com-terminador)
+        * [Campo cadeia com terminador](estrutarq.campo#campo-cadeia-com-terminador)
 
 
-        * [Campo cadeia prefixado pelo comprimento](estrutarq.campo.md#campo-cadeia-prefixado-pelo-comprimento)
+        * [Campo cadeia prefixado pelo comprimento](estrutarq.campo#campo-cadeia-prefixado-pelo-comprimento)
 
 
-        * [Campo cadeia de comprimento fixo](estrutarq.campo.md#campo-cadeia-de-comprimento-fixo)
+        * [Campo cadeia de comprimento fixo](estrutarq.campo#campo-cadeia-de-comprimento-fixo)
 
 
-    * [Valores inteiros](estrutarq.campo.md#module-estrutarq.campo.campo_inteiro)
+    * [Valores inteiros](estrutarq.campo#module-estrutarq.campo.campo_inteiro)
 
 
-        * [Campo inteiro básico](estrutarq.campo.md#campo-inteiro-basico)
+        * [Campo inteiro básico](estrutarq.campo#campo-inteiro-basico)
 
 
-        * [Campo inteiro com terminador](estrutarq.campo.md#campo-inteiro-com-terminador)
+        * [Campo inteiro com terminador](estrutarq.campo#campo-inteiro-com-terminador)
 
 
-        * [Campo inteiro prefixado pelo comprimento](estrutarq.campo.md#campo-inteiro-prefixado-pelo-comprimento)
+        * [Campo inteiro prefixado pelo comprimento](estrutarq.campo#campo-inteiro-prefixado-pelo-comprimento)
 
 
-        * [Campo inteiro binário](estrutarq.campo.md#campo-inteiro-binario)
+        * [Campo inteiro binário](estrutarq.campo#campo-inteiro-binario)
 
 
-        * [Campo inteiro de comprimento fixo](estrutarq.campo.md#campo-inteiro-de-comprimento-fixo)
+        * [Campo inteiro de comprimento fixo](estrutarq.campo#campo-inteiro-de-comprimento-fixo)
 
 
-    * [Valores reais](estrutarq.campo.md#module-estrutarq.campo.campo_real)
+    * [Valores reais](estrutarq.campo#module-estrutarq.campo.campo_real)
 
 
-        * [Campo real básico](estrutarq.campo.md#campo-real-basico)
+        * [Campo real básico](estrutarq.campo#campo-real-basico)
 
 
-        * [Campo real com terminador](estrutarq.campo.md#campo-real-com-terminador)
+        * [Campo real com terminador](estrutarq.campo#campo-real-com-terminador)
 
 
-        * [Campo real prefixado pelo comprimento](estrutarq.campo.md#campo-real-prefixado-pelo-comprimento)
+        * [Campo real prefixado pelo comprimento](estrutarq.campo#campo-real-prefixado-pelo-comprimento)
 
 
-        * [Campo real binário](estrutarq.campo.md#campo-real-binario)
+        * [Campo real binário](estrutarq.campo#campo-real-binario)
 
 
-        * [Campo real de comprimento fixo](estrutarq.campo.md#campo-real-de-comprimento-fixo)
+        * [Campo real de comprimento fixo](estrutarq.campo#campo-real-de-comprimento-fixo)
 
 
-* [Pacote `estrutarq.registro`](estrutarq.registro.md)
+* [Pacote `estrutarq.registro`](estrutarq.registro)
 
 
-    * [Módulo `estrutarq.registro.registro_comum`](estrutarq.registro.md#modulo-estrutarq-registro-registro-comum)
+    * [Módulo `estrutarq.registro.registro_comum`](estrutarq.registro#modulo-estrutarq-registro-registro-comum)
 
 
-* [Pacote `estrutarq.arquivo`](estrutarq.arquivo.md)
+* [Pacote `estrutarq.arquivo`](estrutarq.arquivo)
 
 
-* [Pacote estrutarq.utilitarios](estrutarq.utilitarios.md)
+* [Pacote estrutarq.utilitarios](estrutarq.utilitarios)
