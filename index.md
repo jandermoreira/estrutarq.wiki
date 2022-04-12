@@ -8,16 +8,16 @@
 * [Pacote `estrutarq`](estrutarq)
 
 
-    * [Pacote `estrutarq.dado`](estrutarq.dado)
+    * [Pacote `estrutarq.dado`](dado)
 
 
-    * [Pacote `estrutarq.campo`](estrutarq.campo)
+    * [Pacote `estrutarq.campo`](campo)
 
 
-    * [Pacote `estrutarq.registro`](estrutarq.registro)
+    * [Pacote `estrutarq.registro`](registro)
 
 
-    * [Pacote `estrutarq.arquivo`](estrutarq.arquivo)
+    * [Pacote `estrutarq.arquivo`](arquivo)
 
 
-    * [Pacote estrutarq.utilitarios](estrutarq.utilitarios)
+    * [Pacote estrutarq.utilitarios](utilitarios)
